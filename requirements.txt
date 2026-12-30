@@ -3,7 +3,7 @@ langchain-community
 langchain-experimental
 fastapi
 python-dotenv
-streamlit
+streamlit # For the Streamlit app
 uvicorn
 pydantic
 httpx
@@ -14,6 +14,5 @@ langchain_groq
 langchain_openai
 langgraph
 langchain-google-community[places]
-
 
 -e .

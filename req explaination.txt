@@ -1,0 +1,19 @@
+langchain # Core LangChain library
+langchain-community
+langchain-experimental
+fastapi #for creating endpoints
+python-dotenv #for environment variable management and interaction with .env files
+streamlit #for building web apps (front end)
+uvicorn #ASGI server for serving FastAPI apps(for running up the server)
+pydantic #data validation and settings management using Python type annotations
+httpx #for making async HTTP requests
+requests #for making HTTP requests
+langchain_google_community #for Google Places integration
+langchain_tavily #for Tavily integration
+langchain_groq  #for Groq integration
+langchain_openai #for OpenAI integration
+langgraph #for building and visualizing LangChain applications
+langchain-google-community[places] 
+
+
+-e . #for installing the local package in editable mode
